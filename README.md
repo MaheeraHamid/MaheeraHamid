@@ -79,5 +79,4 @@ Built a device and OS matrix across 10+ Android and iOS configurations, covering
 
 📧 maheerahamid20@gmail.com  
 💼 [LinkedIn](https://www.linkedin.com/in/maheera-hamid/)
-
 📍 Lahore, Pakistan
