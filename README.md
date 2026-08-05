@@ -66,8 +66,11 @@ Built a device and OS matrix across 10+ Android and iOS configurations, covering
 ### 📂 Portfolio
 
 🐞 **[Bug Report Samples](#)** — real defect reports across severity levels
+
 📋 **[Test Documentation](#)** — test plans, test cases, and summary reports
+
 🔌 **[API Testing](#)** — Postman collections and documented test cases
+
 📁 **[Case Studies](#)** — how I approached testing on real products
 
 ---
@@ -75,5 +78,6 @@ Built a device and OS matrix across 10+ Android and iOS configurations, covering
 ### 📫 Reach me
 
 📧 maheerahamid20@gmail.com  
-💼 [LinkedIn](https://www.linkedin.com/in/maheera-hamid/) 
+💼 [LinkedIn](https://www.linkedin.com/in/maheera-hamid/)
+
 📍 Lahore, Pakistan
