@@ -71,11 +71,11 @@ Built a device and OS matrix across 10+ Android and iOS configurations, covering
 
 🐞 **[Bug Report Samples](https://github.com/MaheeraHamid/QA_Portfolio/tree/main/bug-reports)** — real defect reports across severity levels
 
-📋 **[Test Documentation](#)** — test plans, test cases, and summary reports
+📋 **[Test Documentation](https://github.com/MaheeraHamid/QA_Portfolio/tree/main/test-documentation)** — test summary report and quality assessment
 
 🔌 **[API Testing](#)** — Postman collections and documented test cases
 
-📁 **[Case Studies](#)** — how I approached testing on real products
+📁 **[Case Studies](https://github.com/MaheeraHamid/QA_Portfolio/tree/main/case-studies)** — how I approached testing on real products
 
 ---
 
