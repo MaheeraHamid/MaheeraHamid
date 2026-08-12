@@ -69,7 +69,7 @@ Built a device and OS matrix across 10+ Android and iOS configurations, covering
 
 ### 📂 Portfolio
 
-🐞 **[Bug Report Samples](#)** — real defect reports across severity levels
+🐞 **[Bug Report Samples](https://github.com/MaheeraHamid/QA_Portfolio/tree/main/bug-reports)** — real defect reports across severity levels
 
 📋 **[Test Documentation](#)** — test plans, test cases, and summary reports
 
